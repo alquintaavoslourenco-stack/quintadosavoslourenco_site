@@ -11,6 +11,12 @@
 
   /* ===================== Dados — Testemunhos ===================== */
   const TESTEMUNHOS_AIRBNB = [
+    { texto: `Casa muito agradável e acolhedora, onde adorámos ficar. Pão fresco logo pela manhã e um espaço exterior excelente para os animais.`, autor: `— Sónia Lopes, Google (dezembro 2026)` },
+    { texto: `Tivemos uma estadia incrível e sentimo-nos imediatamente em casa. Comunicação muito atenciosa e fácil e muito acolhedora para animais de estimação.`, autor: `— Maria, Airbnb (setembro 2026)` },
+    { texto: `Estadia agradável numa quinta, muito limpa. Os porcos e o burro adoráveis vêm dar um olá à vedação!`, autor: `— Matthew, Airbnb (setembro 2026)` },
+    { texto: `Uma estadia encantadora numa fazenda com porcos e um burro no campo ao lado da casa! Casa muito limpa. Tudo muito confortável.`, autor: `— Victoria Vale, Google (setembro 2026)` },
+    { texto: `Tudo superou as expectativas: casa impecável, anfitriões atenciosos e animais muito bem cuidados. Ambiente tranquilo; teríamos todo o prazer em voltar!`, autor: `— Anna, Booking (julho 2026)` },
+    { texto: `Fátima recebeu-nos calorosamente. Casa perfeita para cães, com terreno cercado, ótimo aquecimento e um pôr do sol incrível. Voltaremos com prazer!`, autor: `— Helmut, Booking (março 2026)` },
     { texto: `Estadia perfeita: lugar lindo, casa impecável e anfitriões extremamente simpáticos. Levámos 5 patudos; adoraram o exterior e o A/C. Queremos voltar!`, autor: `— Laura, Airbnb (julho 2025)` },
     { texto: `Local perfeito para fugir à correria: comodidades excelentes e jardim fantástico. Animais felizes e pão quentinho no portão. Sentimo-nos em casa.`, autor: `— Tisha, Airbnb (maio 2025)` },
     { texto: `Casa incrivelmente equipada: beleza do antigo com comodidades do presente. Vista incrível. Excelente estadia.`, autor: `— Joana, Airbnb (abril 2025)` },
